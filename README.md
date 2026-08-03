@@ -6,7 +6,14 @@
 ![Domain](https://img.shields.io/badge/Domain-Banking-green)
 ![ISO20022](https://img.shields.io/badge/Standard-ISO20022-orange)
 ![SWIFT](https://img.shields.io/badge/Messaging-SWIFT-blueviolet)
+
 ![Role](https://img.shields.io/badge/Role-Senior%20Business%20Analyst-red)
+![Role](https://img.shields.io/badge/Role-Business%20Systems%20Analyst-blue)
+![Role](https://img.shields.io/badge/Role-Product%20Owner-purple)
+
+![Focus](https://img.shields.io/badge/Focus-Payment%20Modernization-success)
+![Focus](https://img.shields.io/badge/Focus-AML%20%26%20KYC-darkgreen)
+![Focus](https://img.shields.io/badge/Focus-API%20Integration-informational)
 
 ------------------------------------------------------------------------
 
