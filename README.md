@@ -90,7 +90,7 @@ The target state is intended to:
 
 ### Project Vision
 
-📄 [Project Vision – v1.0](01-Payment-Modernization/01-Project-Initiation/Project-Vision-v1.0.pdf)
+📄 [Project Vision – v1.0](01-Payment-Modernization/01-Project-Initiation/Project-Vision-v1.0.docx)
 
 **Status:** Approved
 **Version:** 1.0
@@ -121,7 +121,7 @@ It defines:
 
 ### Project Charter
 
-📄 [Project Charter – v1.0](01-Payment-Modernization/01-Project-Initiation/Project-Charter-v1.0.pdf)
+📄 [Project Charter – v1.0](01-Payment-Modernization/01-Project-Initiation/Project-Charter-v1.0.docx)
 
 **Status:** Baseline Draft
 **Version:** 1.0
